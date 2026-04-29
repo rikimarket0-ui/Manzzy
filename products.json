@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prod_1",
+    "name": "DRIP CLIENT NO ROOT",
+    "category": "MOD MENU ANDROID",
+    "image": "https://njy.my.id/files/8me.jpg",
+    "packages": [
+      { "name": "1 DAY", "price": 25000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "3 DAY", "price": 40000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "7 DAY", "price": 70000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "15 DAY", "price": 100000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "30 DAY", "price": 160000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] }
+    ]
+  },
+  {
+    "id": "prod_2",
+    "name": "PRIME MODS",
+    "category": "MOD MENU ANDROID",
+    "image": "https://njy.my.id/files/9mv.jpg",
+    "packages": [
+      { "name": "1 DAY", "price": 15000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "3 DAY", "price": 30000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "7 DAY", "price": 60000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] }
+    ]
+  },
+  {
+    "id": "prod_3",
+    "name": "HG CHEATS APK MOD",
+    "category": "MOD MENU ANDROID",
+    "image": "https://njy.my.id/files/ykx.jpg",
+    "packages": [
+      { "name": "1 DAY", "price": 30000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "7 DAY", "price": 50000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "10 DAY", "price": 70000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "30 DAY", "price": 140000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] }
+    ]
+  },
+  {
+    "id": "prod_4",
+    "name": "PATO TEAM ORANGE",
+    "category": "MOD MENU ANDROID",
+    "image": "https://njy.my.id/files/pr5.jpg",
+    "packages": [
+      { "name": "1 DAY", "price": 50000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "3 DAY", "price": 70000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "7 DAY", "price": 100000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "15 DAY", "price": 150000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "30 DAY", "price": 250000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] }
+    ]
+  },
+  {
+    "id": "prod_5",
+    "name": "PATO TEAM BLUE",
+    "category": "MOD MENU ANDROID",
+    "image": "https://njy.my.id/files/pr5.jpg",
+    "packages": [
+      { "name": "3 DAY", "price": 70000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "7 DAY", "price": 100000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "15 DAY", "price": 150000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "30 DAY", "price": 200000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] }
+    ]
+  },
+  {
+    "id": "prod_6",
+    "name": "FLUORITE FF-IOS",
+    "category": "MOD MENU IOS/IPHONE",
+    "image": "https://njy.my.id/files/5ckz.jpg",
+    "packages": [
+      { "name": "1 DAY", "price": 100000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "7 DAY", "price": 280000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] },
+      { "name": "31 DAY", "price": 500000, "features": ["DAPET TUTOR/PENGAJARAN", "SAFE 🛡️", "NO BL 🛡️", "NO BAN 🛡️", "AMAN AKUN UTAMA 🛡️", "NO SC 🛡️"] }
+    ]
+  },
+  {
+    "id": "prod_7",
+    "name": "OTAX SCRIPT & APK",
+    "category": "SCRIPT & APK",
+    "image": "https://njy.my.id/files/3sx2.jpg",
+    "packages": [
+      { "name": "1 HARI", "price": 5000, "features": ["SENDER GLOBAL 1× PER HARI", "AKSES BUG STANDAR", "DLL"] },
+      { "name": "1 BULAN", "price": 40000, "features": ["SENDER GLOBAL 1× PER HARI", "AKSES BUG STANDAR", "DURASI 30 HARI", "DLL"] },
+      { "name": "FULL UP (PERMANEN)", "price": 60000, "features": ["SENDER GLOBAL 2× PER HARI", "PERMANEN BISA BUG SEPUASNYA", "DLL"] },
+      { "name": "RESELLER (PERMANEN)", "price": 80000, "features": ["SENDER GLOBAL 4× PER HARI", "PERMANEN BISA BUG SEPUASNYA", "BISA JUALAN APK OTAX", "BISA JUALAN SCRIPT OTAX", "DLL"] },
+      { "name": "PARTNER / PT (PERMANEN)", "price": 100000, "features": ["SENDER GLOBAL 5× PER HARI", "PERMANEN BISA BUG SEPUASNYA", "BISA JUALAN APK OTAX", "BISA JUALAN SCRIPT OTAX", "BISA JUALAN RESELLER OTAX", "DLL"] }
+    ]
+  },
+  {
+    "id": "prod_8",
+    "name": "MANTA'X SCRIPT & APK",
+    "category": "SCRIPT & APK",
+    "image": "https://njy.my.id/files/14xt.jpg",
+    "packages": [
+      { "name": "1 HARI", "price": 5000, "features": ["SENDER GLOBAL 1× PER HARI", "AKSES BUG STANDAR", "DLL"] },
+      { "name": "1 BULAN", "price": 40000, "features": ["SENDER GLOBAL 1× PER HARI", "AKSES BUG STANDAR", "DURASI 30 HARI", "DLL"] },
+      { "name": "FULL UP (PERMANEN)", "price": 60000, "features": ["SENDER GLOBAL 3× PER HARI", "PERMANEN BISA BUG SEPUASNYA", "DLL"] },
+      { "name": "RESELLER (PERMANEN)", "price": 80000, "features": ["SENDER GLOBAL 5× PER HARI", "PERMANEN BISA BUG SEPUASNYA", "BISA JUALAN APK MANTA'X", "BISA JUALAN SCRIPT MANTA'X", "DLL"] },
+      { "name": "PARTNER / PT (PERMANEN)", "price": 100000, "features": ["SENDER GLOBAL 6× PER HARI", "PERMANEN BISA BUG SEPUASNYA", "BISA JUALAN APK MANTA'X", "BISA JUALAN SCRIPT MANTA'X", "BISA JUALAN RESELLER MANTA'X", "DLL"] }
+    ]
+  }
+]
